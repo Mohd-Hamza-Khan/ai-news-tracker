@@ -9,47 +9,7 @@
 
 ---
 
-## 📰 Latest AI News — 27 November 2026
-
-### 1. BharatGen Launches Patram 1.5 for AI-Powered Document Processing
-**Published:** 27 November 2026 (ET listing; detailed article dated 26 November)  
-**Source:** [The Economic Times](https://economictimes.indiatimes.com/ai/ai-insights/bharatgens-7-billion-parameter-patram-1-5-is-trained-to-hold-back-rather-than-guess/articleshow/136172471.cms)
-
-BharatGen introduced Patram 1.5, a 7-billion-parameter vision-language model designed to process scanned, handwritten, and multilingual documents. It supports structured text conversion, information extraction, and document question answering. The model can abstain from answering when information is unclear and is available for deployment on private infrastructure.
-
-**Why it matters:** Relevant to document AI, OCR, multimodal RAG, structured extraction, hallucination reduction, and private model deployment.
-
-### 2. Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox
-**Published:** 27 November 2026  
-**Source:** [InfoQ](https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/)
-
-Mozilla partnered with Mistral AI to integrate the 119-billion-parameter Mistral Small 4 model into Firefox Smart Window. The Apache 2.0-licensed model gives users another option in a multi-model AI assistant, with privacy controls and zero data retention commitments from Mistral.
-
-**Why it matters:** Demonstrates the growing importance of open-weight LLMs, model choice, privacy, and multi-model orchestration.
-
-### 3. AI Agent Completes a Bank-Account Payment for a Papa John's Order
-**Published:** 27 November 2026  
-**Source:** [TrueLayer](https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/)
-
-Papa John's and TrueLayer demonstrated an AI agent that could help a customer order food and pay directly from a linked bank account. The pilot involved Lloyds and NatWest. Customer-defined spending limits and bank-app authorisation prevent the agent from independently exceeding its permissions.
-
-**Why it matters:** A practical example of agentic commerce, API integrations, autonomous transactions, and permission-controlled AI agents.
-
-### 4. JPMorgan Warns That 24 Million Jobs Could Be at Risk from AI
-**Published:** 27 November 2026  
-**Source:** [The Economic Times](https://economictimes.indiatimes.com/news/international/business/jp-morgan-24-million-jobs-at-risk-globally-over-the-next-five-years-due-to-ai/articleshow/136207356.cms)
-
-A JPMorgan Wealth Management report estimates that AI could displace around 24 million knowledge-worker jobs globally over five years under an illustrative scenario. The report notes that job disruption may happen through unfilled positions and task automation rather than only direct layoffs.
-
-**Why it matters:** Highlights the growing importance of AI engineering, automation, integration, and productivity-focused development skills.
-
-### 5. Nikesh Arora Says India Should Focus on AI Adoption Rather Than Only Building Frontier Models
-**Published:** 27 November 2026  
-**Source:** [The Economic Times](https://economictimes.indiatimes.com/tech/technology/et-conversations-nikesh-arora-on-how-india-can-win-the-ai-diffusion-race-while-avoiding-capital-sinkholes/articleshow/136216491.cms)
-
-Palo Alto Networks CEO Nikesh Arora argued that India's AI opportunity lies in deploying AI across businesses and industries instead of focusing only on expensive frontier-model development. He emphasised practical adoption and measurable productivity improvements.
-
-**Why it matters:** Reinforces the demand for applied AI engineering, production RAG, AI agents, workflow automation, and enterprise integrations.
+paste here
 
 _Last reviewed: November 27, 2026_
 
