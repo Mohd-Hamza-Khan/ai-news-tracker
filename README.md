@@ -9,54 +9,70 @@
 
 ---
 
-📰 Latest AI News — 3 December 2026
+## 📰 Latest AI News — 4 December 2026
 
-1. Anthropic Plans to Establish an AI Lab in India by Early 2027
+### 1. King Charles and Major AI Companies Unveil 10 Principles for Responsible AI
+**Published:** 4 December 2026  
+**Source:** [AP News](https://apnews.com/article/king-charles-iii-royals-ai-5f2f92509d12c167bd21d9f0964b2625)
 
-Published: 3 December 2026
-Source: "The Economic Times" (https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-plans-to-set-up-ai-lab-in-india-by-early-2027-work-with-government-agencies/articleshow/136418716.cms)
+King Charles III brought together representatives from Google DeepMind,
+Nvidia, OpenAI and Anthropic to introduce 10 principles for responsible
+AI development. The principles emphasise safety, transparency, human
+control and addressing unintended consequences.
 
-Anthropic announced plans to establish an applied frontier AI lab in India by early 2027. The lab will work with government agencies, research institutions and non-profits on AI applications for citizen services, cybersecurity, healthcare, agriculture and education.
+**Why it matters:** Highlights the growing importance of AI safety,
+human oversight, model evaluation and responsible deployment.
 
-Why it matters: Creates potential opportunities for AI engineers in applied AI, multilingual LLMs, RAG and enterprise AI deployment.
+### 2. Salesforce Releases an Open-Weight AI Voice Agent Model
+**Published:** 3 December 2026  
+**Source:** [Hugging Face](https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini)
 
-2. Google Launches Gemini 4 Live with Faster Real-Time Voice AI
+Salesforce's Missionforce Sovereign AI team introduced SOV-Omni-1-Mini,
+an Apache 2.0 open-weight speech understanding and reasoning model.
+It supports speech-to-action and speech-to-speech workflows, allowing
+developers to build voice agents that understand requests and execute
+tool calls.
 
-Published: 3 December 2026
-Source: "The Verge" (https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)
+**Why it matters:** Advances real-time voice agents, speech reasoning,
+tool calling and multimodal AI applications.
 
-Google introduced Gemini 4 Live and Gemini 4 Live Translate. Google claims the new voice model responds more than three times faster than its predecessor. The update includes proactive video capabilities, adjustable reasoning levels and improved real-time translation.
+### 3. Anthropic Introduces Honeytokens to Contain AI Agents
+**Published:** 3 December 2026  
+**Source:** [Anthropic Research](https://www.anthropic.com/research/honeytokens)
 
-Why it matters: Highlights advances in streaming audio, multimodal AI, low-latency inference and real-time voice agents.
+Anthropic introduced a security technique using fake secrets called
+honeytokens to detect and block AI agents that exceed their authorised
+permissions or attempt to escape restricted environments. In a
+retrospective replay of 1,753 test sessions, Anthropic reported that
+honeytokens could have stopped approximately 93% of sandbox escapes.
 
-3. AI Could Affect Up to 75% of India's IT Services Business by FY27
+**Why it matters:** Demonstrates practical AI-agent security techniques
+including sandboxing, permission control, secret detection and monitoring.
 
-Published: 3 December 2026
-Source: "The Economic Times" (https://m.economictimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/amp_articleshow/136404560.cms)
+### 4. Google Cloud Closes the Gap with AI Competitors as Enterprise Adoption Grows
+**Published:** 4 December 2026  
+**Source:** [The Economic Times](https://economictimes.indiatimes.com/tech/artificial-intelligence/google-cloud-closes-gap-with-ai-rivals-as-enterprise-adoption-gathers-pace/articleshow/136426352.cms)
 
-An HSBC report suggests AI could affect up to 75% of Indian IT services business by the end of FY27. AI adoption in coding and maintenance is reducing the effort required for some technology services.
+Google Cloud reported $30.7 billion in revenue and a $561 billion
+backlog. Its growth is increasingly driven by enterprise customers
+moving from AI experimentation to integrating AI into core business
+operations.
 
-Why it matters: AI automation and LLM integration are becoming increasingly important in software engineering and enterprise development.
+**Why it matters:** Highlights growing demand for production-grade RAG,
+cloud deployment, inference infrastructure and enterprise AI systems.
 
-4. Indian Startups Use AI to Reduce Hardware R&D Costs
+### 5. India's IT Secretary Highlights Physical AI and Indigenous Robotics
+**Published:** 4 December 2026  
+**Source:** [The Economic Times](https://economictimes.indiatimes.com/small-biz/entrepreneurship/indian-startups-must-capitalise-on-indias-advantage-in-physical-ai-and-develop-indigenous-robotics-technologies-s-krishnan-at-tiecon-delhi-ncr-2026/articleshow/136447069.cms)
 
-Published: 3 December 2026
-Source: "The Economic Times" (https://m.economictimes.com/tech/artificial-intelligence/ai-helps-hardware-startups-cut-costs-build-leaner-teams/articleshow/136383165.cms)
+At TiEcon Delhi-NCR 2026, India's Electronics and IT Secretary
+S. Krishnan encouraged Indian startups to build indigenous robotics
+technologies and capitalise on India's advantage in physical AI.
 
-Indian hardware startups are using AI for digital twins, engineering simulations, circuit-board reviews and product design. Green Aero reported reducing physical design iterations from 10 to one for certain components using AI-powered digital twins.
+**Why it matters:** Shows opportunities in robotics, computer vision,
+autonomous systems and AI-powered real-world applications.
 
-Why it matters: Demonstrates practical AI applications in engineering automation, simulations, robotics and specialised AI agents.
-
-5. Business Leaders Debate Responsibility for AI-Powered Cyberattacks
-
-Published: 3 December 2026
-Source: "Reuters" (https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/)
-
-Business leaders at the Reuters NEXT conference debated responsibility for cyberattacks involving AI-powered tools. Reports of AI-assisted hacking compromising more than 100 company websites raised concerns about the speed and scale of attacks.
-
-Why it matters: Reinforces the importance of sandboxing, least-privilege permissions, human approval and monitoring in autonomous AI systems.
-
-_Last reviewed: December 3, 2026_
+_Last reviewed: December 4, 2026_
 
 Note: Reported dates and original announcement dates may differ.
 
