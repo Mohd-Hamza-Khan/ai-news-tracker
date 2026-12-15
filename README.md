@@ -9,7 +9,7 @@
 
 ---
 
-🗞️ # AI News — December 14, 2026
+# 🗞️ AI News — December 14, 2026
 
 ## 1. OpenAI introduces Skydive: ChatGPT can operate your Mac
 **Source:** OpenAI | **Date:** December 14, 2026
