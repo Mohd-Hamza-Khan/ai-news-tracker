@@ -46,6 +46,18 @@ Stripe expanded Radar with account evaluations for sign-ups and logins, helping 
 
 [Read original article](https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse)
 
+## 5. NVIDIA explains why companies should specialise open models
+**Source:** NVIDIA | **Date:** December 14, 2026
+
+NVIDIA argued that companies can build lasting advantages by adapting open models to proprietary data, specialised tasks, and business workflows through post-training and evaluation.
+
+**Why it matters:** AI engineers should understand when to use prompting, RAG, fine-tuning, distillation, and task-specific evaluations.
+
+[Read original article](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)
+
+---
+**Daily focus:** Computer-use agents, persistent agent workflows, domain-specific speech models, AI security, and open-model specialisation.
+
 
 1. AI agents can be distracted by video games during cyberattacks
 
