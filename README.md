@@ -9,22 +9,57 @@
 
 ---
 
-# 🗞️ AI News — December 14, 2026
+# 🗞️ AI News — December 15, 2026
 
-paste here
-## 5. NVIDIA explains why companies should specialise open models
-**Source:** NVIDIA | **Date:** December 14, 2026
+## 1. Meesho uses AI agents to review and approve low-risk code changes
+**Source:** OpenAI | **Date:** December 15, 2026
 
-NVIDIA argued that companies can build lasting advantages by adapting open models to proprietary data, specialised tasks, and business workflows through post-training and evaluation.
+Indian e-commerce company Meesho built mReview using GPT-6.1 Sol and the Codex SDK. Multiple agents check code for functional bugs, security issues, and performance problems. A separate verification agent checks whether suspected issues are supported by evidence. Higher-risk changes remain subject to human review.
 
-**Why it matters:** AI engineers should understand when to use prompting, RAG, fine-tuning, distillation, and task-specific evaluations.
+**Why it matters:** A practical example of multi-agent code review, verification agents, codebase-wide reasoning, and human-in-the-loop software engineering.
 
-[Read original article](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)
+[Read original article](https://openai.com/business/customer-stories/meesho-code-review-codex/)
+
+## 2. Google releases Gemini Decision 2
+**Source:** Google DeepMind | **Date:** December 15, 2026
+
+Google introduced Gemini Decision 2, a model designed for fast decision-making and evaluation across text, images, audio, video, and PDFs. It supports multimodal and long-context tasks and is available through Google AI Studio and Gemini for business preview.
+
+**Why it matters:** Decision models can support agent routing, classification, ranking, multimodal quality checks, and decision pipelines.
+
+[Read original article](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+
+## 3. Google launches Lyria 4 for controllable AI music generation
+**Source:** Google DeepMind | **Date:** December 15, 2026
+
+Google introduced Lyria 4, a music-generation model that can plan song structure, work with user recordings, edit individual sections, and modify instrument stems without regenerating the entire track.
+
+**Why it matters:** Demonstrates structured multimodal generation, timestamped representations, localized editing, and context preservation across iterative outputs.
+
+[Read original article](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)
+
+## 4. Google Flow gets an agent for multi-shot video production
+**Source:** Google Labs | **Date:** December 15, 2026
+
+Google announced a redesigned Flow agent that can plan, generate, score, and edit multi-shot videos up to 60 seconds in a single conversation. It coordinates shot planning, visuals, voiceovers, music, and targeted edits.
+
+**Why it matters:** Shows how agents can coordinate specialized generative tools while maintaining project context and enabling iterative editing.
+
+[Read original article](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
+
+## 5. Hugging Face introduces Diffusers.js for browser-based generative AI
+**Source:** Hugging Face | **Date:** December 15, 2026
+
+Hugging Face released Diffusers.js, an open-source JavaScript library that runs diffusion models locally in browsers using WebGPU. The preview supports image, video, and music generation without a server or API key.
+
+**Why it matters:** Enables browser-based inference, client-side AI applications, WebGPU optimization, and privacy-conscious generative AI.
+
+[Read original article](https://huggingface.co/blog/diffusersjs)
 
 ---
-**Daily focus:** Computer-use agents, persistent agent workflows, domain-specific speech models, AI security, and open-model specialisation.
+**Daily focus:** Multi-agent code review, multimodal decision models, controllable audio generation, creative agents, and browser-based AI inference.
 
-_Last reviewed: December 14, 2026_
+_Last reviewed: December 15, 2026_
 
 Note: Reported dates and original announcement dates may differ.
 
