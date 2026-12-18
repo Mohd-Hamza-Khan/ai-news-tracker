@@ -9,63 +9,62 @@
 
 ---
 
-# 🗞️ AI News — December 16, 2026
+# 🗞️ AI News — December 17, 2026
 
-1. Anthropic and Arm bring AI agents closer to controlling physical devices
+## 1. Mistral releases Mistral 5 Nano and Flash
+**Source:** Mistral AI | **Date:** December 17, 2026
 
-Source: Anthropic | Date: December 16, 2026
+Mistral introduced two open-weight models developed with NVIDIA and the Nemotron Coalition:
 
-Anthropic, Arm and HHMI Janelia are expanding the Model Hardware Standard (MHS), a specification that allows AI agents to interact with physical devices through a common interface. Applications include robotics, industrial automation, scientific equipment and sensors. The partners are preparing to open-source the standard.
+- Mistral 5 Nano: 95B total parameters, 7B active parameters.
+- Mistral 5 Flash: 422B total parameters, 24B active parameters.
 
-Why it matters: AI agents are expanding beyond software into physical environments. Developers need to understand hardware integration, device permissions, safety constraints and robotics workflows.
+Both models are available as previews under an open-weight licence.
 
-"Read original article" (https://www.anthropic.com/news/model-hardware-standard-arm)
+**Why it matters:** Efficient model architectures, mixture-of-experts, GPU optimisation and self-hosted inference are important skills for AI engineers.
 
-2. Google makes Gemini computer use free on Mac in India
+[Read original announcement](https://mistral.ai/news/mistral-5/)
 
-Source: Google | Release update: December 15, 2026
+## 2. Anthropic introduces Claude Conjectures for AI-assisted biology research
+**Source:** Anthropic | **Date:** December 17, 2026
 
-Google expanded Gemini computer-use access to eligible free users in India, the US, Japan and South Korea. Gemini can perform desktop tasks across applications and websites, such as extracting information from PDFs, filling forms and editing photos. Users can monitor and stop its actions, with confirmation required for sensitive tasks.
+Anthropic introduced an open catalogue of biological research conjectures generated with help from Claude agents. The company says its agents identified tens of thousands of candidate discoveries by analysing public genomic and protein-structure data. Several hundred promising candidates are being shared, with up to $100 million in grants for experimental research.
 
-Why it matters: Computer-use agents combine visual understanding, planning, UI interaction and permission management.
+**Why it matters:** Demonstrates multi-agent research, scientific data analysis, hypothesis generation and human-led verification.
 
-"Read original release notes" (https://gemini.google/release-notes/)
+[Read original announcement](https://www.anthropic.com/conjectures)
 
-3. Google AI Studio adds app publishing, database viewing and analytics
+## 3. ElevenLabs launches its first lip-sync model
+**Source:** ElevenLabs | **Date:** December 17, 2026
 
-Source: Google Developers Blog | Date: December 15, 2026
+ElevenLabs introduced Eleven Lipsync, a model that synchronises a speaker's mouth movements with replacement audio. Developers can access it through ElevenAPI, ElevenCreative and ElevenLabs-hosted MCP.
 
-Google AI Studio now allows eligible Google Cloud Starter Tier accounts to publish up to 10 apps on Cloud Run without a billing account. It also adds an integrated Firestore database viewer and analytics for published applications.
+**Why it matters:** Audio-video alignment, multimodal pipelines and API-based media generation are becoming useful production capabilities.
 
-Why it matters: Developers can move from AI prototypes towards deployed applications with hosting, database integration and monitoring.
+[Read original announcement](https://elevenlabs.io/blog/eleven-lipsync)
 
-"Read original article" (https://developers.googleblog.com/en/publish-more-apps-google-ai-studio/)
+## 4. Google introduces Gemini Titanium for cybersecurity
+**Source:** Google / Economic Times | **Announcement:** December 16, 2026; ET coverage: December 17
 
-4. AWS adds stronger guardrail controls to Bedrock AgentCore
+Google introduced Gemini Titanium, a specialised cybersecurity model designed for vulnerability discovery, penetration testing, malware analysis, security patching and red-teaming. Access is restricted to vetted partners through Fairwind Beacon.
 
-Source: AWS | Date: December 15, 2026
+**Why it matters:** Defensive AI agents require code analysis, vulnerability detection, security controls and responsible disclosure processes.
 
-AWS expanded Bedrock AgentCore Policy Authoring to integrate Amazon Bedrock Guardrails. Developers can inspect model inputs, outputs and tool responses before they are passed through an agent workflow.
+[Read Economic Times coverage](https://economictimes.indiatimes.com/tech_topic.cms?perpage=8&query=ArtificialIntelligence)
 
-Why it matters: Production agents need policy enforcement, input/output validation, tool permissions and observability.
+## 5. Replit acquires Cline to strengthen agentic software development
+**Source:** Replit / Cline | **Announcement:** December 16, 2026
 
-"Read original article" (https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/)
+Replit acquired Cline, the open-source AI coding-agent company. Cline reported more than 15 million downloads and 100,000 daily active users. Its technology supports model choice, tool integrations and developer-controlled agent workflows. Cline will remain open source under Apache 2.0.
 
-5. Microsoft Copilot reportedly crosses 80 million weekly commercial users
+**Why it matters:** Agent harnesses, context management, tool execution, error recovery and model flexibility are becoming core parts of AI software engineering.
 
-Source: Bloomberg, via The Information | Report date: December 15, 2026
-
-Microsoft Copilot reportedly surpassed 80 million weekly commercial users, more than doubling over the previous year. The figure includes both free and paid users and was attributed to an internal company meeting.
-
-Why it matters: Enterprise AI adoption depends on recurring usage, useful integrations and measurable productivity improvements—not just model capabilities.
-
-"Read original report" (https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users/)
+[Read original announcement](https://replit.com/news/replit-acquires-cline)
 
 ---
+**Daily focus:** Open-weight models, multi-agent scientific research, multimodal video generation, AI cybersecurity and agentic coding.
 
-Daily focus: Physical AI, computer-use agents, AI app deployment, agent security and enterprise adoption.
-
-_Last reviewed: December 16, 2026_
+_Last reviewed: December 17, 2026_
 
 Note: Reported dates and original announcement dates may differ.
 
