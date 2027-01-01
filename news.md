@@ -8,7 +8,53 @@ This file stores news stories that are no longer featured in the main README.
 
 ## December 2026
 
-# 🗞️ AI News — 27 December 2026
+# 🗞️ AI News — 28 December 2026
+
+Top 5 Headlines
+
+1. AWS previews managed OpenAI agents on Bedrock
+   Managed agent orchestration, persistent sessions, and sub-agent workflows.
+   "Source" (https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/)
+
+2. Sand.ai releases MAGI-2
+   An open-weight model for synchronized video and audio generation, with substantial GPU requirements.
+   "Source" (https://huggingface.co/sand-ai/MAGI-2)
+
+3. InclusionAI releases LLaDA3.0-Live
+   A real-time voice model designed to handle interruptions and continuous conversations.
+   "Source" (https://huggingface.co/inclusionAI/LLaDA3.0-Live)
+
+4. Dexmal releases DM1-Flash
+   A 5B vision-language-action model for robotic reasoning and manipulation.
+   "Source" (https://github.com/dexmal/opendm)
+
+5. Mistral discloses Vibe sandbox breach
+   Some coding-agent sandboxes were accessed without authorization, highlighting agent security risks.
+   "Source" (https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)
+
+What to Learn
+
+- Agent orchestration and context management
+- Sandbox security and credential isolation
+- Real-time voice agents
+- Vision-language-action models
+- Multimodal inference infrastructure
+
+Practical Project
+
+Build a Secure Coding Agent
+
+Implement:
+
+- Isolated execution environments
+- Short-lived credentials
+- Restricted tools and network access
+- Persistent task state
+- Tool-call and file-change audit logs
+
+Key Takeaway
+
+AI development is moving toward managed agents, real-time multimodal systems, and stronger security requirements.
 
 Top 5 AI developments
 
